@@ -134,9 +134,16 @@ streamlit run app.py
 * Model Comparison Chart
 
 ---
-
 ## Author
 
-Kohinoor Soni
+**Kohinoor Soni**
 
-GitHub: https://github.com/Kohinoor-14
+B.Tech Computer Science Engineering
+
+KIIT University
+
+---
+
+## License
+
+This project is developed for educational and academic purposes.
